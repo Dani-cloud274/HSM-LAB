@@ -1,0 +1,4 @@
+# Preserve the exact bytes used in the signature checks.
+/mensaje.txt -text
+/mensaje-modificado.txt -text
+/mensaje.sig binary
