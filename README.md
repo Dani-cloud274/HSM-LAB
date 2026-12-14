@@ -125,3 +125,7 @@ Copia a Windows los dos mensajes, la firma y la clave pública PEM. Si generas o
 SoftHSM es un módulo criptográfico implementado en software. El laboratorio valida la firma mediante PKCS#11 y su verificación desde otro sistema. Las garantías físicas de un HSM y el uso en producción quedan fuera del alcance.
 
 La verificación presupone que se conoce y se confía en la clave pública. Los PIN, la clave privada y el directorio de tokens se conservan en el entorno local y quedan fuera de la entrega.
+
+## Memoria técnica
+
+[Consultar la memoria técnica de HSM-LAB (PDF)](docs/HSM-LAB-Memoria-Tecnica.pdf)
